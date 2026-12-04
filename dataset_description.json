@@ -1,0 +1,23 @@
+{
+  "Name": "Resting-state EEG data (BIDS)",
+  "BIDSVersion": "1.9.0",
+  "Authors": [
+    "Takashi Nakao"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/szy4t",
+      "URL": "https://osf.io/szy4t/"
+    }
+  ],
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://osf.io/szy4t/",
+    "https://doi.org/10.17605/osf.io/szy4t",
+    "https://osf.io/szy4t/",
+    "https://doi.org/10.17605/osf.io/szy4t"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

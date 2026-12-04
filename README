@@ -1,0 +1,55 @@
+# Resting-state EEG data (BIDS)
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Resting-state EEG data (BIDS). This deposit contains 81 participant(s); 81 EEG recording(s); task(s): rest. Source record: https://osf.io/szy4t/.
+This dataset contains resting-state EEG data (EC1, EC2, EC3;
+eyes-closed resting-state recorded before EDM, between EDM and IDM,
+and after IDM) for each participant. Task (EDM/IDM) periods have
+been removed, using each session's single start trigger (S111,
+S131, S151 for EC1, EC2, EC3 respectively) and a fixed window of
+300 seconds.
+
+IMPORTANT: EC1, EC2, and EC3 are stored CONCATENATED TOGETHER in a
+single continuous file per participant (sub-XX_task-rest_eeg.set),
+in their original recording order, rather than as three separate
+files. This is deliberate: in our original analysis pipeline, ASR
+and ICA were computed on the three segments while still
+concatenated, and ICA decomposition results depend on how much and
+which data are used for training. Splitting the segments into
+separate files at this (pre-ASR/ICA) stage would make it
+impossible to exactly reproduce that step. EEGLAB automatically
+inserts a boundary event at each splice point, and the original
+S111/S131/S151 trigger events are preserved in the file, so EC1,
+EC2, and EC3 can be identified or re-extracted at any later
+processing stage (e.g. after applying your own ASR/ICA to this
+combined file, mirroring our original pipeline).
+
+Processing applied prior to sharing: resampling to 250 Hz and
+1-45 Hz bandpass filtering ONLY. No bad-channel removal, ASR,
+re-referencing, or ICA-based artifact rejection has been applied
+to this shared dataset (see the accompanying analysis code,
+extract_rest_and_convert_to_BIDS.m, for the exact processing
+steps and parameters).
+
+Data from the EDM and IDM task periods, and any further-processed
+(ASR/ICA-cleaned) versions of this data, are not shared here, as
+they are being used in ongoing and planned research within our
+laboratory.
+
+## Citation and contact
+
+Takashi Nakao. "Resting-state EEG data (BIDS)". https://osf.io/szy4t/. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+
+## At a glance
+
+- 81 participant(s); 81 EEG recording(s); task(s): rest (conversion is signal-identical; details in Conversion above).

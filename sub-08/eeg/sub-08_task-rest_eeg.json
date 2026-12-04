@@ -1,0 +1,14 @@
+{
+  "TaskName": "rest",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "n/a",
+  "SoftwareFilters": {
+    "EEGLAB_pop_eegfiltnew": {
+      "HighPassHz": 1,
+      "LowPassHz": 45
+    }
+  },
+  "RecordingType": "continuous",
+  "EEGChannelCount": 64
+}
