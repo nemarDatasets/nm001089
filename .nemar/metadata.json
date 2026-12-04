@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Takashi Nakao": {
+      "orcid": "0000-0002-2227-4526"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/szy4t",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001089",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001089",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Resting-state EEG data (BIDS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.40 GB (164 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".html",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Resting-state EEG recordings from 81 participants, comprising three eyes-closed segments (EC1, EC2, EC3) acquired before, between, and after economic and intertemporal decision-making tasks. The task periods were removed and the three segments are stored concatenated in one continuous file per participant. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz, with no further artifact rejection or re-referencing. This is a BIDS conversion of the OSF release.",
+  "methods_description": "Eyes-closed resting-state EEG was recorded before the EDM task, between EDM and IDM, and after IDM. Fixed 300-second windows were extracted from each session using the start triggers (S111, S131, S151) and concatenated in recording order. The data were resampled to 250 Hz and band-pass filtered at 1-45 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "eyes closed"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "long-range temporal correlations"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    }
+  ],
+  "source_hash": "914224154ef1a20c12c98b926f3b72a5c9baf17df944a7945db13fe24aff48e8"
+}
