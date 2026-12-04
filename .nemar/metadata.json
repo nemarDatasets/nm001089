@@ -1,11 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting-state EEG data (BIDS)",
+  "description": "Resting-state EEG recordings from 81 participants, collected as eyes-closed segments before, between, and after external and internal decision-making tasks. The three 300-second segments (EC1, EC2, EC3) are concatenated in a single continuous file per participant. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz, with no further artifact rejection. The dataset supports analysis of resting-state alpha dynamics in relation to individual differences in value-based choice.",
+  "methods_description": "Eyes-closed resting-state EEG was recorded before EDM, between EDM and IDM, and after IDM. Task periods were removed using the start triggers (S111, S131, S151) and a fixed 300 s window. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz. No bad-channel removal, ASR, re-referencing, or ICA was applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Takashi Nakao": {
       "orcid": "0000-0002-2227-4526"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting-state"
+    },
+    {
+      "term": "eyes-closed"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "long-range temporal correlations"
+    },
+    {
+      "term": "decision making"
+    },
+    {
+      "term": "value-based choice"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/szy4t",
@@ -21,16 +49,18 @@
       "identifier": "https://nemar.org/dataset/nm001089",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.31234/osf.io/34jhy_v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Resting-state EEG data (BIDS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.40 GB (164 files)"
   ],
@@ -43,29 +73,5 @@
     ".set",
     ".tsv"
   ],
-  "description": "Resting-state EEG recordings from 81 participants, comprising three eyes-closed segments (EC1, EC2, EC3) acquired before, between, and after economic and intertemporal decision-making tasks. The task periods were removed and the three segments are stored concatenated in one continuous file per participant. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz, with no further artifact rejection or re-referencing. This is a BIDS conversion of the OSF release.",
-  "methods_description": "Eyes-closed resting-state EEG was recorded before the EDM task, between EDM and IDM, and after IDM. Fixed 300-second windows were extracted from each session using the start triggers (S111, S131, S151) and concatenated in recording order. The data were resampled to 250 Hz and band-pass filtered at 1-45 Hz.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "eyes closed"
-    },
-    {
-      "term": "alpha oscillations"
-    },
-    {
-      "term": "long-range temporal correlations"
-    },
-    {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    }
-  ],
-  "source_hash": "914224154ef1a20c12c98b926f3b72a5c9baf17df944a7945db13fe24aff48e8"
+  "source_hash": "29753f94c26026e53736a380cc9f1d6df072756a1c9c8149d469969ea1ac9f37"
 }
