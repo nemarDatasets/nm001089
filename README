@@ -48,7 +48,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+- Ethics approvals recorded in dataset_description.json: Ethics Committee of the Graduate School of Education at Hiroshima University (Declaration of Helsinki; written informed consent obtained from all participants; DOI 10.31234/osf.io/34jhy_v4).
 
 ## At a glance
 

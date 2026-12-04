@@ -16,8 +16,10 @@
   "ReferencesAndLinks": [
     "https://osf.io/szy4t/",
     "https://doi.org/10.17605/osf.io/szy4t",
-    "https://osf.io/szy4t/",
-    "https://doi.org/10.17605/osf.io/szy4t"
+    "https://doi.org/10.31234/osf.io/34jhy_v4"
+  ],
+  "EthicsApprovals": [
+    "Ethics Committee of the Graduate School of Education at Hiroshima University (Declaration of Helsinki; written informed consent obtained from all participants)"
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
