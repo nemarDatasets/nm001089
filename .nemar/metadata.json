@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Resting-state EEG data (BIDS)",
-  "description": "Resting-state EEG recordings from 81 participants, collected as eyes-closed segments before, between, and after external and internal decision-making tasks. The three 300-second segments (EC1, EC2, EC3) are concatenated in a single continuous file per participant. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz, with no further artifact rejection. The dataset supports analysis of resting-state alpha dynamics in relation to individual differences in value-based choice.",
-  "methods_description": "Eyes-closed resting-state EEG was recorded before EDM, between EDM and IDM, and after IDM. Task periods were removed using the start triggers (S111, S131, S151) and a fixed 300 s window. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz. No bad-channel removal, ASR, re-referencing, or ICA was applied.",
+  "description": "A BIDS derivative dataset of eyes-closed resting-state EEG from 81 healthy Japanese university students, mirroring the preprocessed OSF release by Takashi Nakao. Recordings were made with 63 scalp electrodes plus one vertical EOG channel, downsampled to 250 Hz, bandpass filtered at 1-45 Hz, and concatenated into three 300-s eyes-closed segments per participant. The data support studies of resting-state alpha dynamics and individual differences in value-based decision making.",
+  "methods_description": "EEG was recorded at 1,000 Hz from 63 active Ag/AgCl actiCAP electrodes plus one vertical EOG channel using a BrainAmp DC amplifier, with a nose-tip reference and AFz ground. Upstream processing in EEGLAB downsampled the data to 250 Hz, applied a 1-45 Hz FIR bandpass filter, and extracted and concatenated three 300-s eyes-closed resting-state blocks (before, between, and after decision-making tasks) per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,22 +16,21 @@
       "term": "EEG"
     },
     {
-      "term": "resting-state"
+      "term": "resting state"
     },
     {
-      "term": "eyes-closed"
+      "term": "eyes closed"
     },
     {
       "term": "alpha oscillations"
     },
     {
-      "term": "long-range temporal correlations"
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "decision making"
-    },
-    {
-      "term": "value-based choice"
+      "term": "BIDS derivative"
     }
   ],
   "related_identifiers": [
@@ -54,6 +53,11 @@
       "identifier": "10.31234/osf.io/34jhy_v4",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/osf.io/aqrns",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,7 +75,8 @@
     ".m",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "29753f94c26026e53736a380cc9f1d6df072756a1c9c8149d469969ea1ac9f37"
+  "source_hash": "400cc255ce0cc997311ae8bc0f7de43a0d8bdd3c12b088b1488a54d81e83cef4"
 }
