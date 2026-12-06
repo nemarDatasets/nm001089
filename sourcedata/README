@@ -1,6 +1,8 @@
 # Source Metadata
 
-- Title (repository metadata): Resting-state EEG data (BIDS)
-- Source URL: https://osf.io/szy4t/
-- Source DOI: 10.17605/osf.io/szy4t
-- License (repository metadata): CC-BY-4.0
+- Title (OSF EEG component metadata): Resting-state EEG data (BIDS)
+- Source EEG component URL: https://osf.io/aqrns/
+- Source EEG component DOI: 10.17605/osf.io/aqrns
+- Parent OSF project: https://osf.io/szy4t/ (DOI: 10.17605/osf.io/szy4t)
+- Associated preprint: https://doi.org/10.31234/osf.io/34jhy_v4
+- License (OSF component aqrns): CC-BY-4.0

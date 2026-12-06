@@ -2,7 +2,7 @@
   "TaskName": "rest",
   "SamplingFrequency": 250.0,
   "PowerLineFrequency": "n/a",
-  "EEGReference": "n/a",
+  "EEGReference": "nose",
   "SoftwareFilters": {
     "EEGLAB_pop_eegfiltnew": {
       "HighPassHz": 1,
@@ -10,5 +10,8 @@
     }
   },
   "RecordingType": "continuous",
-  "EEGChannelCount": 64
+  "EEGChannelCount": 64,
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp DC",
+  "EEGGround": "AFz"
 }

@@ -1,2 +1,8 @@
+1.0.1 2026-12-06
+  - Updated SourceDatasets, sourcedata/README, LICENSE, and README to cite the actual CC-BY-4.0 OSF EEG child component (doi:10.17605/osf.io/aqrns, https://osf.io/aqrns/), keeping the parent OSF project (doi:10.17605/osf.io/szy4t) and preprint (doi:10.31234/osf.io/34jhy_v4) in ReferencesAndLinks.
+  - Set DatasetType to 'derivative' and added GeneratedBy documenting the upstream EEGLAB 2024.0 preprocessing (1,000 Hz -> 250 Hz resampling, 1-45 Hz FIR bandpass filtering, EC1/EC2/EC3 concatenation).
+  - Recorded BrainAmp DC hardware, nose reference, and AFz ground in all 81 *_eeg.json sidecars, documented EEGLAB .set triggers S111/S131/S151/boundary in README, and updated EthicsApprovals to the verbatim Hiroshima University ethics quote from Section 2.1 of the paper.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.

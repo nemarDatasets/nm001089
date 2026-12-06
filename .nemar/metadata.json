@@ -5,7 +5,7 @@
   "description": "Resting-state EEG recordings from 81 participants, collected as eyes-closed segments before, between, and after external and internal decision-making tasks. The three 300-second segments (EC1, EC2, EC3) are concatenated in a single continuous file per participant. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz, with no further artifact rejection. The dataset supports analysis of resting-state alpha dynamics in relation to individual differences in value-based choice.",
   "methods_description": "Eyes-closed resting-state EEG was recorded before EDM, between EDM and IDM, and after IDM. Task periods were removed using the start triggers (S111, S131, S151) and a fixed 300 s window. Data were resampled to 250 Hz and band-pass filtered at 1-45 Hz. No bad-channel removal, ASR, re-referencing, or ICA was applied.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Takashi Nakao": {
       "orcid": "0000-0002-2227-4526"

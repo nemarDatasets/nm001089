@@ -6,20 +6,29 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17605/osf.io/szy4t",
-      "URL": "https://osf.io/szy4t/"
+      "DOI": "10.17605/osf.io/aqrns",
+      "URL": "https://osf.io/aqrns/"
     }
   ],
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "ReferencesAndLinks": [
-    "https://osf.io/szy4t/",
+    "https://doi.org/10.17605/osf.io/aqrns",
+    "https://osf.io/aqrns/",
     "https://doi.org/10.17605/osf.io/szy4t",
+    "https://osf.io/szy4t/",
     "https://doi.org/10.31234/osf.io/34jhy_v4"
   ],
   "EthicsApprovals": [
-    "Ethics Committee of the Graduate School of Education at Hiroshima University (Declaration of Helsinki; written informed consent obtained from all participants)"
+    "The experimental protocol was approved by the Ethics Committee of the Graduate School of Education at Hiroshima University. All participants provided written informed consent prior to study participation, in line with the guidelines set by the Hiroshima University Research Ethics Committee and in accordance with the Declaration of Helsinki."
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the OSF EEG dataset component (Takashi Nakao, https://doi.org/10.17605/osf.io/aqrns), the parent OSF project (https://doi.org/10.17605/osf.io/szy4t), and the associated study (https://doi.org/10.31234/osf.io/34jhy_v4).",
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB",
+      "Version": "2024.0",
+      "Description": "Upstream preparation by Takashi Nakao (extract_rest_and_convert_to_BIDS.m under MATLAB R2022b): downsampling from 1,000 Hz to 250 Hz, 1-45 Hz FIR bandpass filtering (pop_eegfiltnew), and extraction and concatenation of the three 300-s eyes-closed resting-state segments (EC1, EC2, EC3; triggers S111, S131, S151) into BIDS EEGLAB .set format."
+    }
+  ]
 }
