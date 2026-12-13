@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Resting-state EEG data (BIDS)",
-  "description": "A BIDS derivative dataset of eyes-closed resting-state EEG from 81 healthy Japanese university students, mirroring the preprocessed OSF release by Takashi Nakao. Recordings were made with 63 scalp electrodes plus one vertical EOG channel, downsampled to 250 Hz, bandpass filtered at 1-45 Hz, and concatenated into three 300-s eyes-closed segments per participant. The data support studies of resting-state alpha dynamics and individual differences in value-based decision making.",
-  "methods_description": "EEG was recorded at 1,000 Hz from 63 active Ag/AgCl actiCAP electrodes plus one vertical EOG channel using a BrainAmp DC amplifier, with a nose-tip reference and AFz ground. Upstream processing in EEGLAB downsampled the data to 250 Hz, applied a 1-45 Hz FIR bandpass filter, and extracted and concatenated three 300-s eyes-closed resting-state blocks (before, between, and after decision-making tasks) per participant.",
+  "description": "A BIDS derivative dataset of preprocessed eyes-closed resting-state EEG from 81 healthy Japanese university students, mirroring the OSF release by Takashi Nakao. Recordings were made with 63 scalp electrodes plus one vertical EOG channel, downsampled to 250 Hz, band-pass filtered at 1-45 Hz, and concatenated from three 300-s eyes-closed segments per participant. The data accompany a study of resting-state alpha long-range temporal correlations and the balance between reward-learned and internally generated values in free choice.",
+  "methods_description": "EEG was recorded from 63 active Ag/AgCl electrodes (actiCAP) plus one vertical EOG channel using a BrainAmp DC amplifier at 1,000 Hz. The nose tip served as the online reference and AFz as the ground. Upstream processing in EEGLAB 2024.0 downsampled the data to 250 Hz, applied a 1-45 Hz FIR band-pass filter, and concatenated three 300-s eyes-closed resting blocks (EC1, EC2, EC3) per participant. No bad-channel removal, ASR, re-referencing, or ICA was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,10 @@
       "term": "alpha oscillations"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+      "term": "long-range temporal correlations"
     },
     {
-      "term": "BIDS derivative"
+      "term": "decision making"
     }
   ],
   "related_identifiers": [
@@ -78,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "400cc255ce0cc997311ae8bc0f7de43a0d8bdd3c12b088b1488a54d81e83cef4"
+  "source_hash": "0348e8adabc27311cdeefe779ee2d433c44ac33e7f78e062d78f8ca11d6da97f"
 }
