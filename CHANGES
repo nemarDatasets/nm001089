@@ -1,3 +1,6 @@
+1.0.2 2026-12-13
+  - Update metadata date.
+
 1.0.1 2026-12-06
   - Updated SourceDatasets, sourcedata/README, LICENSE, and README to cite the actual CC-BY-4.0 OSF EEG child component (doi:10.17605/osf.io/aqrns, https://osf.io/aqrns/), keeping the parent OSF project (doi:10.17605/osf.io/szy4t) and preprint (doi:10.31234/osf.io/34jhy_v4) in ReferencesAndLinks.
   - Set DatasetType to 'derivative' and added GeneratedBy documenting the upstream EEGLAB 2024.0 preprocessing (1,000 Hz -> 250 Hz resampling, 1-45 Hz FIR bandpass filtering, EC1/EC2/EC3 concatenation).
