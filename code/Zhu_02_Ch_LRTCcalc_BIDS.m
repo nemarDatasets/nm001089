@@ -20,11 +20,11 @@ clear;
 
 % Path to your local EEGLAB installation. EDIT to match your own
 % environment.
-eeglabPath = 'D:\MATLAB\eeglab2025.0.0';
+eeglabPath = '<toolbox_dir>';
 
 % Path to your local NBT toolbox installation. EDIT to match your own
 % environment.
-NBT_Path = 'D:\MATLAB\NBTpublic-NBTv0.5.5-public';
+NBT_Path = '<toolbox_dir>';
 
 % Path to the "preprocessed" derivatives folder produced by
 % ZhuTask_continuous_01_preprocessUsingCL_ASR_forRest_BIDS.m (the

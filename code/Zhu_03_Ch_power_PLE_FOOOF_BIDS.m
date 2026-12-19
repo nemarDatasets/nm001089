@@ -21,13 +21,13 @@ close all;
 % =========================================================================
 
 % 1. FOOOF (fooof_mat) のパス
-fooofPath = 'D:\MATLAB\fooof_mat-main';
+fooofPath = '<toolbox_dir>';
 
 % 2. EEGLAB のパス
-eeglabPath = 'D:\MATLAB\eeglab2025.0.0';
+eeglabPath = '<toolbox_dir>';
 
 % 3. NBT Toolbox のパス (除外用)
-NBT_Path = 'D:\MATLAB\NBTpublic-NBTv0.5.5-public';
+NBT_Path = '<toolbox_dir>';
 
 % 4. BIDS derivatives (preprocessed) フォルダのパス
 %    ZhuTask_continuous_01_preprocessUsingCL_ASR_forRest_BIDS.m の出力先

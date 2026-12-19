@@ -19,7 +19,7 @@ clear; restoredefaultpath; rehash toolboxcache;
 
 
 % EEGLAB
-eeglabPath = ' D:\MATLAB\eeglab2025.0.0';
+eeglabPath = ' <toolbox_dir>';
 addpath(eeglabPath); eeglab; close;
 
 % Remove EEGLAB's bundled fieldtrip-lite from the path if present (avoid conflicts)
@@ -27,11 +27,11 @@ ftlite_path = fullfile(fileparts(which('eeglab.m')), 'plugins', 'Fieldtrip-lite2
 if exist(ftlite_path, 'dir'), rmpath(genpath(ftlite_path)); end
 
 % FieldTrip
-ft_path = 'D:\MATLAB\fieldtrip-20250523';
+ft_path = '<toolbox_dir>';
 addpath(ft_path); ft_defaults;
 
 % NBT (remove old Fileio/fieldtrip from path)
-nbt_path = 'D:\MATLAB\NBTpublic-NBTv0.5.5-public';
+nbt_path = '<toolbox_dir>';
 addpath(genpath(nbt_path));
 rmpath(genpath(fullfile(nbt_path, 'External', 'EEGlab', 'plugins', 'Fileio141108')));
 rmpath(genpath(fullfile(nbt_path, 'External', 'fieldtrip')));
@@ -123,8 +123,8 @@ P.source_mode     = 'vecnorm3';     % 'rank1' or 'vecnorm3'
 if ~isfield(P,'include_cerebellum'), P.include_cerebellum = false; end
 
 % FreeSurfer pial surfaces (left/right)
-lh_file = 'D:\MATLAB\freesurfer-linux-ubuntu22_x86_64-7-dev\freesurfer\subjects\fsaverage\xhemi\surf\lh.pial';
-rh_file = 'D:\MATLAB\freesurfer-linux-ubuntu22_x86_64-7-dev\freesurfer\subjects\fsaverage\xhemi\surf\rh.pial';
+lh_file = '<toolbox_dir>';
+rh_file = '<toolbox_dir>';
 
 % Inflated surface (both hemispheres)
 infl_file = fullfile(ft_path, 'template', 'anatomy', 'surface_inflated_both.mat');

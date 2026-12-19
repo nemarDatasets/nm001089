@@ -7,7 +7,7 @@
 clear; clc;
 %% ------- SETTINGS (EDIT THESE) -------
 % Path to your local FieldTrip installation
-ft_path = 'D:\MATLAB\fieldtrip-20250523';
+ft_path = '<toolbox_dir>';
 % Path to the BIDS derivatives dataset root produced by the earlier scripts
 % (ZhuTask_continuous_01/06/10..._BIDS.m)
 bidsDerivRoot = 'REPLACE_WITH_PATH_TO_BIDS_DATASET\derivatives';
