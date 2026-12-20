@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Resting-state EEG data (BIDS)",
-  "description": "Preprocessed eyes-closed resting-state EEG from 81 healthy Japanese university students, recorded with a 64-channel system (63 scalp electrodes plus vertical EOG). The recordings were downsampled to 250 Hz, bandpass filtered at 1-45 Hz, and the three 300-s eyes-closed segments per participant were concatenated into a single EEGLAB file. The dataset mirrors an OSF release and accompanies a study of resting-state alpha long-range temporal correlations and the balance between reward-learned and internally generated values.",
-  "methods_description": "EEG was recorded at 1,000 Hz from 63 active Ag/AgCl electrodes (actiCAP, extended 10-20 montage, nose-tip reference, AFz ground) plus one vertical EOG channel, using a BrainAmp DC amplifier. Upstream processing in EEGLAB 2024.0 downsampled the data to 250 Hz, applied a 1-45 Hz FIR bandpass filter, and concatenated three 300-s eyes-closed resting blocks (before, between, and after decision-making tasks). No bad-channel removal, ASR, re-referencing, or ICA was applied.",
+  "description": "Preprocessed eyes-closed resting-state EEG from 81 healthy Japanese university students, recorded with 64 channels (63 scalp electrodes plus vertical EOG). The recordings were downsampled to 250 Hz, bandpass filtered at 1-45 Hz, and the three 300-s eyes-closed segments per participant were concatenated into one file. The data were collected for a study of resting-state alpha long-range temporal correlations and the balance between reward-learned and internally generated values in decision making.",
+  "methods_description": "EEG was recorded at 1,000 Hz from 63 active Ag/AgCl actiCAP electrodes (extended 10-20 montage, nose-tip reference, AFz ground) plus one vertical EOG channel, using a BrainAmp DC amplifier. Upstream processing in EEGLAB downsampled the data to 250 Hz, applied a 1-45 Hz FIR bandpass filter, and concatenated three 300-s eyes-closed resting blocks (before, between, and after decision-making tasks). No bad-channel removal, ASR, re-referencing, or ICA was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "long-range temporal correlations"
     },
     {
-      "term": "value-based decision making"
+      "term": "decision making"
     }
   ],
   "related_identifiers": [
@@ -50,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/34jhy_v4",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.17605/osf.io/aqrns",
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "042e6cb1176688dc7aac6dd60cb1f1b1eecf482d445b4d5b1ab53ff9457d24b4"
+  "source_hash": "a3497bef94d1f21cc42cb041efbcfe0305a115a48f800cadc38d6dddcb00c638"
 }
