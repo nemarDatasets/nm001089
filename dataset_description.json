@@ -7,12 +7,13 @@
     "SourceDatasets": [
         {
             "DOI": "10.17605/osf.io/aqrns",
-            "URL": "https://osf.io/aqrns/"
+            "URL": "https://osf.io/aqrns/",
+            "Version": "1.0"
         }
     ],
     "DatasetType": "derivative",
     "License": "CC-BY-4.0",
-    "Version": "1.0.3",
+    "Version": "1.0.4",
     "ReferencesAndLinks": [
         "https://doi.org/10.17605/osf.io/aqrns",
         "https://osf.io/aqrns/",

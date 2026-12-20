@@ -1,3 +1,6 @@
+1.0.4	2026-12-20
+  - Removed stale 'in *_channels.tsv' reference in README, added File Layout section, pinned SourceDatasets Version, and removed abridged LICENSE file.
+
 1.0.3 2026-12-19
   - Regenerated real derivatives/neuralreport/ via neural_report_qc.
 

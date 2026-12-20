@@ -20,7 +20,7 @@ Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/
 
 ## Acquisition and upstream preprocessing
 
-1. **Original EEG acquisition (`1,000 Hz`):** Recorded from `63` active Ag/AgCl scalp electrodes (`actiCAP`, Brain Products GmbH; extended international `10–20` montage, online reference at the tip of the nose, ground at `AFz`, impedance `< 20 kΩ`) plus `1` vertical EOG channel (`64` channels total in `*_channels.tsv`), amplified by a **BrainAmp DC** system (`250 Hz` hardware low-pass filter) and digitized at **`1,000 Hz`**.
+1. **Original EEG acquisition (`1,000 Hz`):** Recorded from `63` active Ag/AgCl scalp electrodes (`actiCAP`, Brain Products GmbH; extended international `10–20` montage, online reference at the tip of the nose, ground at `AFz`, impedance `< 20 kΩ`) plus `1` vertical EOG channel (`64` channels total, stored in the EEGLAB `.set` headers), amplified by a **BrainAmp DC** system (`250 Hz` hardware low-pass filter) and digitized at **`1,000 Hz`**.
 2. **Upstream processing prior to release (`EEGLAB 2024.0`, MATLAB R2022b):** Using `extract_rest_and_convert_to_BIDS.m`, signals were downsampled from **`1,000 Hz` to `250.0 Hz`**, FIR bandpass-filtered at **`1–45 Hz`** (`pop_eegfiltnew`), and the three `300-s` eyes-closed resting-state blocks (`EC1` before EDM, `EC2` between EDM and IDM, `EC3` after IDM) were extracted and concatenated in recording order into a single `sub-XX_task-rest_eeg.set` file per participant (`units: uV`). No bad-channel removal, ASR, average re-referencing, or ICA rejection was applied to these shared pre-ASR/ICA files so users can reproduce AMICA training across the concatenated segments.
 3. **NEMAR BIDS curation:** Preserves the exact `250.0 Hz` EEGLAB `.set` signals, channel locations, and `EEG.event` markers from `osf.io/aqrns` without modifying sample values, adds `Manufacturer`/`EEGReference`/`EEGGround` metadata in `*_eeg.json`, and includes `derivatives/neuralreport/`.
 
@@ -35,5 +35,15 @@ Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/
 
 ## Licence and ethics status (2026-12-06)
 
-- **Licence recorded for this deposit:** `CC-BY-4.0` (matching OSF child component `https://doi.org/10.17605/osf.io/aqrns`; see `LICENSE`).
+- **Licence recorded for this deposit:** `CC-BY-4.0` (matching OSF child component `https://doi.org/10.17605/osf.io/aqrns`).
 - **Ethics approvals recorded in `dataset_description.json`:** `"The experimental protocol was approved by the Ethics Committee of the Graduate School of Education at Hiroshima University. All participants provided written informed consent prior to study participation, in line with the guidelines set by the Hiroshima University Research Ethics Committee and in accordance with the Declaration of Helsinki."` (verbatim from Section 2.1 of `https://doi.org/10.31234/osf.io/34jhy_v4`).
+
+## File Layout
+
+- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` license, ethics approval, and `SourceDatasets` provenance.
+- `participants.tsv`: Participant table listing all 81 subjects (`sub-01` through `sub-81`).
+- `sub-<label>/eeg/`: Preprocessed eyes-closed resting-state EEG recordings in EEGLAB format (`sub-<label>_task-rest_eeg.set`, `.fdt`) and accompanying `*_eeg.json` sidecars (81 recordings total across 81 subjects, 250 Hz, 64 channels).
+- `code/`: Upstream MATLAB analysis scripts (with local machine paths replaced by `<toolbox_dir>`).
+- `derivatives/neuralreport/`: Automated signal QC reports generated with `neural_report_qc`.
+- `sourcedata/`: Source provenance notes (`sourcedata/README`).
+- `CHANGES`: Revision history.
