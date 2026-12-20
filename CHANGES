@@ -1,5 +1,10 @@
+1.0.5	2026-12-20
+  - Restored the official NEMAR CC-BY-4.0 LICENSE file at the dataset root, matching the License field in dataset_description.json (supersedes the abridged LICENSE removed in 1.0.4).
+  - README File Layout reconciled with the files on disk: LICENSE, dataset_description.json, participants.tsv, sub-01..sub-81/eeg/, code/ (6 MATLAB scripts), derivatives/neuralreport/, sourcedata/README, CHANGES, and repository configuration files. No channels-file references remain.
+  - Bumped dataset_description.json Version to 1.0.5.
+
 1.0.4	2026-12-20
-  - Removed stale 'in *_channels.tsv' reference in README, added File Layout section, pinned SourceDatasets Version, and removed abridged LICENSE file.
+  - Removed the stale channels-file wording in README, added File Layout section, pinned SourceDatasets Version, and removed the abridged LICENSE file (restored as the official text in 1.0.5).
 
 1.0.3 2026-12-19
   - Regenerated real derivatives/neuralreport/ via neural_report_qc.
