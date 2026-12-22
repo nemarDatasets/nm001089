@@ -1,0 +1,22 @@
+{
+  "dataset_id": "nm001089",
+  "version": "1.0.5",
+  "generated_at": "2026-12-22T03:50:41.403Z",
+  "source": null,
+  "complete": false,
+  "completeness": {
+    "files_present": 162,
+    "files_declared": 163,
+    "bytes_present": 4721194961,
+    "bytes_declared": 4721404229,
+    "pct_bytes": 0.9999556767457625
+  },
+  "missing": [
+    {
+      "path": "derivatives/neuralreport/report.html",
+      "key": "SHA256E-s116161--cdd3629560e7439244293a21f50091eec5774c235e9703e7dda62cb3ae6125fd.html",
+      "declared_size": 116161,
+      "reason": "absent"
+    }
+  ]
+}
