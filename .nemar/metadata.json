@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Resting-state EEG data (BIDS)",
-  "description": "Preprocessed eyes-closed resting-state EEG from 81 healthy Japanese university students, mirroring the OSF release by Takashi Nakao. For each participant, three 300-s eyes-closed segments recorded before, between, and after decision-making tasks were downsampled to 250 Hz, band-pass filtered at 1-45 Hz, and concatenated. The recordings come from a study of resting-state alpha scale-free dynamics and the balance between reward-learned and preference-based values during free choice.",
-  "methods_description": "EEG was recorded at 1,000 Hz from 63 active Ag/AgCl scalp electrodes (actiCAP, extended 10-20 montage, nose-tip reference, AFz ground) plus one vertical EOG channel, using a BrainAmp DC amplifier. Upstream processing in EEGLAB 2024.0 downsampled the data to 250 Hz, applied a 1-45 Hz FIR band-pass filter, and concatenated three 300-s eyes-closed resting segments (EC1, EC2, EC3) per participant. No bad-channel removal, ASR, re-referencing, or ICA was applied.",
+  "description": "Preprocessed eyes-closed resting-state EEG from 81 healthy Japanese university students, recorded with 64 channels (63 scalp electrodes plus one vertical EOG channel). The three 300-s eyes-closed segments per participant were downsampled to 250 Hz, bandpass filtered at 1-45 Hz, and concatenated. The recordings come from a study of resting-state alpha long-range temporal correlations and the balance between reward-learned and internally generated values in free choice. This BIDS derivative mirrors the upstream OSF release.",
+  "methods_description": "EEG was recorded from 63 active Ag/AgCl scalp electrodes (actiCAP, extended 10-20 montage, nose-tip reference, AFz ground) plus one vertical EOG channel, using a BrainAmp DC amplifier at 1,000 Hz. Upstream processing in EEGLAB downsampled the data to 250 Hz, applied a 1-45 Hz FIR bandpass filter, and concatenated three 300-s eyes-closed resting-state blocks (before, between and after decision-making tasks). No bad-channel removal, ASR, re-referencing or ICA was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -50,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/34jhy_v4",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.17605/osf.io/aqrns",
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2c07135869d7aaca727c0e4d3c6dc9bd2186cd553721acb3dc98a4c51528f006"
+  "source_hash": "b7e8365ed377d05632049c1ab27438cb65fcb778fea9be96025c354d29e9c5fa"
 }
