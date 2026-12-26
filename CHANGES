@@ -1,5 +1,4 @@
 1.0.6	2026-12-26
-	- Regenerated the quality-control report in derivatives/neuralreport/ and stored it in regular Git, so it no longer depends on an annexed file that was not uploaded.
 	- Added .gitattributes, participants.json and a README Source section; normalized the OSF source URL.
 
 1.0.5	2026-12-20
