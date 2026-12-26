@@ -6,13 +6,17 @@
 
 BIDS EEG **derivative** dataset (`DatasetType: derivative`, `BIDS 1.9.0`) mirroring the preprocessed eyes-closed resting-state EEGLAB (`.set`) BIDS release published by Takashi Nakao under the `CC-BY-4.0` OSF child component **`osf.io/aqrns`** (`https://doi.org/10.17605/osf.io/aqrns`, Resting-state EEG data (BIDS)). Because the upstream release resampled the recordings from `1,000 Hz` to `250 Hz`, applied a `1–45 Hz` FIR bandpass filter, and concatenated the three `300-s` eyes-closed resting segments (`EC1`, `EC2`, `EC3`) per participant prior to sharing, this dataset is labelled `derivative`.
 
-- **EEG dataset source component (`SourceDatasets`):** https://osf.io/aqrns/ (`doi:10.17605/osf.io/aqrns`, `CC-BY-4.0`).
+- **EEG dataset source component (`SourceDatasets`):** https://osf.io/aqrns (`doi:10.17605/osf.io/aqrns`, `CC-BY-4.0`).
 - **Parent OSF project (behavioral data, analysis scripts, and project overview):** https://osf.io/szy4t/ (`doi:10.17605/osf.io/szy4t`).
 - **Associated paper:** https://doi.org/10.31234/osf.io/34jhy_v4.
 
+## Source
+
+Takashi Nakao, "Resting-state EEG data (BIDS)", OSF, https://osf.io/aqrns (doi:10.17605/osf.io/aqrns), `CC-BY-4.0`.
+
 ## Citation
 
-Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/aqrns`, https://osf.io/aqrns/. Parent OSF project: `doi:10.17605/osf.io/szy4t`. Associated study: `doi:10.31234/osf.io/34jhy_v4`.
+Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/aqrns`, https://osf.io/aqrns. Parent OSF project: `doi:10.17605/osf.io/szy4t`. Associated study: `doi:10.31234/osf.io/34jhy_v4`.
 
 ## Source scope and participant count
 
@@ -35,7 +39,7 @@ Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/
   - `S151`: onset of `EC3` (`300 s` eyes-closed resting-state after `IDM`).
   - `boundary`: EEGLAB segment-splice boundary marker.
 
-## Licence and ethics status (2026-12-06)
+## Licence and ethics
 
 - **Licence recorded for this deposit:** `CC-BY-4.0` (matching OSF child component `https://doi.org/10.17605/osf.io/aqrns`). The full licence text is in the `LICENSE` file at the dataset root.
 - **Ethics approvals recorded in `dataset_description.json`:** `"The experimental protocol was approved by the Ethics Committee of the Graduate School of Education at Hiroshima University. All participants provided written informed consent prior to study participation, in line with the guidelines set by the Hiroshima University Research Ethics Committee and in accordance with the Declaration of Helsinki."` (verbatim from Section 2.1 of `https://doi.org/10.31234/osf.io/34jhy_v4`).
@@ -44,8 +48,9 @@ Takashi Nakao (2025). "Resting-state EEG data (BIDS)" OSF, `doi:10.17605/osf.io/
 
 - `LICENSE`: Official NEMAR `CC-BY-4.0` license text, matching the `License` field in `dataset_description.json`.
 - `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` license, ethics approval, and `SourceDatasets` provenance.
+- `participants.json`: Column description for `participants.tsv`.
 - `participants.tsv`: Participant table listing all 81 subjects (`sub-01` through `sub-81`).
-- `.bidsignore`, `.gitignore`, `.nemar/`, `.github/`: Repository and BIDS-validator configuration files (not part of the data).
+- `.bidsignore`, `.gitignore`, `.gitattributes`, `.nemar/`, `.github/`: Repository and BIDS-validator configuration files (not part of the data).
 - `sub-<label>/eeg/`: Preprocessed eyes-closed resting-state EEG recordings in EEGLAB format (`sub-<label>_task-rest_eeg.set`, `.fdt`) and accompanying `*_eeg.json` sidecars (81 recordings total across 81 subjects, 250 Hz, 64 channels).
 - `code/`: Upstream MATLAB analysis scripts (with local machine paths replaced by `<toolbox_dir>`).
 - `derivatives/neuralreport/`: Automated signal QC reports generated with `neural_report_qc`.
